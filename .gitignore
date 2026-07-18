@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+venv_wildfire/
+.env
+.Python
+
+# Node
+node_modules/
+dist/
+*.local
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Nested / backup git metadata
+.git.bak/
+**/.git.bak/
+
+# Jupyter
+.ipynb_checkpoints/
